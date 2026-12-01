@@ -1,6 +1,6 @@
 # Router Cisco 2810 Series
 
-> **Nota sobre el nombre:** esta página conserva el título solicitado, «Router Cisco 2810 Series». El equipo de las fotografías está identificado en su etiqueta como **Cisco 2811** (PID: CISCO2811), perteneciente a la familia Cisco 2800. No debe confundirse con un modelo 2810.
+> **Nota sobre el nombre:** esta página conserva el título solicitado, «Router Cisco 2810 Series». El equipo está identificado en su etiqueta como **Cisco 2811** (PID: CISCO2811), perteneciente a la familia Cisco 2800. No debe confundirse con un modelo 2810.
 
 ## 1. Identificación del equipo
 
@@ -21,7 +21,7 @@ La serie Cisco 2800 se presentó en 2004. Esa es la fecha de lanzamiento de la f
 
 ## 2. Componentes internos observados
 
-En la fotografía del interior se distinguen los siguientes elementos. La identificación funcional de los circuitos sin referencia legible es orientativa; no se debe asignar una función concreta a un chip únicamente por su forma o posición.
+En el interior se distinguen los siguientes elementos. La identificación funcional de los circuitos sin referencia legible es orientativa; no se debe asignar una función concreta a un chip únicamente por su forma o posición.
 
 | Elemento                          | Función                                                                                   |
 | --------------------------------- | ----------------------------------------------------------------------------------------- |
@@ -35,13 +35,13 @@ En la fotografía del interior se distinguen los siguientes elementos. La identi
 | Circuitos integrados              | Realizan funciones de procesamiento y control; la función exacta depende de su referencia |
 | Tarjeta/módulo inferior           | Requiere leer las referencias de sus chips para identificar con certeza su función        |
 
-**Aclaración:** no se puede confirmar visualmente la capacidad instalada de RAM o Flash ni la referencia exacta de la CPU en las fotografías disponibles. Se debe comprobar con los comandos del apartado 9.
+**Aclaración:** no se puede confirmar visualmente la capacidad instalada de RAM o Flash ni la referencia exacta de la CPU. Se debe comprobar con los comandos del apartado 9.
 
 ## 3. Interfaces físicas
 
 ### Interfaces integradas
 
-En el panel fotografiado se identifican dos puertos RJ-45 Fast Ethernet:
+En el panel se identifican dos puertos RJ-45 Fast Ethernet:
 
 | Interfaz         | Cantidad | Función                                                         |
 | ---------------- | -------: | --------------------------------------------------------------- |
@@ -115,7 +115,7 @@ Entre las funciones que pueden estar disponibles según IOS y módulos:
 * AAA: autenticación, autorización y accounting.
 * QoS: clasificación y priorización del tráfico.
 
-En la placa fotografiada se lee la referencia **AIM-VPN/EPII-PLUS**. Este módulo proporciona aceleración criptográfica para funciones VPN compatibles. Su presencia no significa que exista una VPN configurada.
+En la placa se lee la referencia **AIM-VPN/EPII-PLUS**. Este módulo proporciona aceleración criptográfica para funciones VPN compatibles. Su presencia no significa que exista una VPN configurada.
 
 ## 7. Memoria y almacenamiento
 
