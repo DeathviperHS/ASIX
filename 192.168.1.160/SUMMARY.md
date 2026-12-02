@@ -32,3 +32,4 @@
 ## 🛜 Router Cisco
 
 * [Router Cisco 2810 Series](router-cisco/router-cisco-2810-series.md)
+* [Router Cisco 2811](router-cisco/router-cisco-2811.md)
