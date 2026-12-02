@@ -1,6 +1,6 @@
 # Router Cisco 2811
 
-> **Identificación:** el Cisco 2811 pertenece a la familia Cisco 2800 de routers de servicios integrados (ISR). Esta página reúne esa información y la amplía con el análisis físico, técnico, funcional y de integración solicitado para ASIX1. Las características generales proceden de la documentación de la familia; los datos de serie y del módulo AIM corresponden a la unidad descrita en la página anterior y deben contrastarse con el equipo que se tenga delante.
+> **Identificación:** el Cisco 2811 pertenece a la familia Cisco 2800 de routers de servicios integrados (ISR). Esta página reúne esa información y la amplía con el análisis físico, técnico, funcional y de integración solicitado para ASIX1. Las características generales proceden de la documentación de la familia.
 
 ## 1. Inspección física e identificación
 
